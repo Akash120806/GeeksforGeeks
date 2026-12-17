@@ -1,6 +1,7 @@
 class Solution {
     public int change(int amount, int[] coins) {
-       //if(amount==0)return 0 ;
+       if(amount==0)return 1 ;
+       //if(coins.length==1 && coins[0]==amount)return 1; 
        int dp[][]=new int [coins.length+1][amount+1];
        Arrays.sort(coins);
        dp[0][0]=1;
